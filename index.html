@@ -7,7 +7,7 @@
 <meta name="description" content="One hundred young-adult books that were challenged or banned, with the reason each one was challenged. Push the button and meet one at random.">
 <style>
   :root{
-    --bg:#f9ecef; --panel:#fff9fb; --ink:#2e1a2a; --muted:#8a6a80;
+    --bg:#f9ecef; --panel:#fff9fb; --ink:#2e1a2a; --muted:#7c5c72;
     --plum:#6d2b57; --plum-deep:#471a38; --rose:#c06a7a; --rose-soft:#f6e3e7;
     --line:#e8d3da; --pink:#f2c9d8;
   }
@@ -47,9 +47,19 @@
   .pick-card .buy a{color:var(--plum);font-weight:700}
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
   footer p{margin:0 0 8px}
+
+/* legal-batch2-dec30 */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:static;width:auto;height:auto;display:inline-block;padding:10px 16px;margin:12px 0;background:var(--panel);color:var(--ink);border:2px solid var(--ink);border-radius:8px;font-weight:700}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.legal-dec30{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);text-align:left}
+.legal-dec30 h2{font-size:18px;margin:0 0 8px;color:var(--ink)}
+.legal-dec30 p{margin:0 0 8px}
 </style>
+<style id="required-a11y-dec30-rm">@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}html{scroll-behavior:auto!important}}</style>
 </head>
 <body>
+  <a class="skip-link" href="#picker">Skip to the book picker</a>
   <div class="wrap">
     <header class="hero">
       <img src="hero.webp" alt="Cozy cartoon bedroom: a girl with headphones reading at her desk and two teenagers lounging on the bed reading, bookshelves all around, rain on the window">
@@ -59,19 +69,30 @@
         <p class="updated">Last updated: December 5, 2026</p>
       </div>
     </header>
+<main id="main-landmark-dec30"><!-- required-a11y-dec30 landmark -->
 
-    <section class="picker" aria-label="Random book picker">
+    <section class="picker" id="picker" tabindex="-1" aria-label="Random book picker">
       <h2>Not sure where to start?</h2>
       <p>Let fate pick one. Every book here was challenged or banned somewhere.</p>
       <button class="btn" id="surprise" type="button">Show me the book</button>
       <div class="pick" id="pick" aria-live="polite"></div>
     </section>
 
-    <footer>
+    </main><!-- /required-a11y-dec30 landmark -->
+<footer>
       <p>Sources: the American Library Association&rsquo;s Most Challenged Books lists and PEN America&rsquo;s Index of School Book Bans. Reasons given are the challengers&rsquo; stated reasons, as documented by ALA and PEN.</p>
       <p>Falling off a list doesn&rsquo;t mean a book is unbanned — titles stay here unless they are verified as no longer challenged anywhere.</p>
       <p>Cover images shown are the books&rsquo; real published covers. Books without a cover shown use a plain title card.</p>
-    </footer>
+    
+      <section class="legal-dec30" aria-label="Privacy, terms and accessibility">
+        <h2>Privacy &amp; the plain basics</h2>
+        <p><strong>Privacy:</strong> This page has no sign-up, account, or form, and its code sets no cookies and runs no analytics or ad trackers. The book picker runs in your browser; nothing you do here is sent to us or stored by this page. The hosting service receives standard technical information (such as your IP address and browser type) to serve the page, as hosting services do. Because no tracking is used, there is no cookie banner; if tracking is ever added, this notice will be updated and consent asked first.</p>
+        <p><strong>Book covers &amp; rights:</strong> Cover images are the books&rsquo; real published covers, shown only so you can recognise each book. Covers, titles, and book text belong to their publishers, authors, and other rights holders; no ownership of them is claimed here, and showing a cover is not an endorsement by its rights holder.</p>
+        <p><strong>Links &amp; nothing sold here:</strong> Amazon, Barnes &amp; Noble, and Bookshop.org links are plain search links, not affiliate links &mdash; no commission is earned if you buy. Nothing is sold on this page and there is no checkout, so there is no refund policy here; any purchase is between you and that bookseller under their terms and prices.</p>
+        <p><strong>Accuracy:</strong> Challenge and ban information comes from the ALA and PEN America sources named above and can change as lists are updated; a book&rsquo;s current status in a particular school or library can differ. Reasons shown are the challengers&rsquo; stated reasons, not this site&rsquo;s judgment of the book. Some of these young-adult books deal with mature themes &mdash; check the edition and content before handing one to a younger reader.</p>
+        <p><strong>Accessibility:</strong> This page aims to meet WCAG 2.2 AA: a skip link, visible keyboard focus, a clearly labelled picker button, and cover images labelled with the book title. If something here is hard to use, that is a real problem to fix &mdash; but no public contact email or form is published yet, so there is honestly no direct route to report it today. No contact address has been invented to fill that gap.</p>
+      </section>
+    <p data-fun-starter-dec30-disclosure>Accessibility choices (text size, theme, spacing, motion, sounds) save only in this browser on this device, never sent anywhere; Reset in the Accessibility panel or clearing site data removes them.</p></footer>
   </div>
 
 <script>
@@ -108,13 +129,148 @@ document.getElementById('surprise').addEventListener('click', function(){
   document.getElementById('pick').scrollIntoView({behavior:'smooth', block:'nearest'});
 });
 </script>
-<!-- site-basics-dec27 -->
-<style>:focus-visible{outline:3px solid currentColor;outline-offset:2px}</style>
-<footer aria-label="Privacy, terms, contact and disclaimer" style="max-width:1100px;margin:40px auto 0;padding:20px 18px 34px;border-top:1px solid rgba(128,128,128,.45);font-size:.92rem;line-height:1.55">
-<p><strong>Privacy.</strong> No account or checkout is offered on this page, and this page does not collect personal information. The hosting provider may keep standard server logs. This site does not sell personal information.</p>
-<p><strong>Terms.</strong> This is free general learning material, provided as-is; it may change or contain errors. Use your own judgment, and check third-party sites' own terms and privacy policies when you follow a link.</p>
-<p><strong>Disclaimer.</strong> Book descriptions and challenge reasons are summaries for general information; check the linked sources and the books themselves for the full record. Cover images are the books' real published covers and remain the property of their respective publishers and rights holders, shown to identify the books. Retailer links are plain search links, not affiliate links; prices and availability belong to the retailer.</p>
-<p><strong>Contact.</strong> No public contact email or contact form for this site is published yet.</p>
-</footer>
+
+<!-- fun-starter-dec30: Accessibility starter pack (source only). Built-in, no overlay, no compliance claim. Choices save only in this browser on this device (localStorage key kam-a11y-switch-v1), never sent. Reset or clearing site data removes them. -->
+<style id="fun-starter-dec30-style">
+#fun-starter-dec30{position:fixed;top:.6rem;right:.6rem;z-index:2147483000;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#fun-starter-dec30 *{box-sizing:border-box}
+#fun-starter-dec30 .fs-btn{min-height:44px;min-width:44px;padding:.55rem .9rem;border-radius:999px;border:3px solid #fff;background:var(--fs-accent,#333);color:#fff;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+#fun-starter-dec30 .fs-panel{position:absolute;top:calc(100% + .5rem);right:0;width:min(92vw,24rem);max-height:82vh;overflow:auto;background:#fffaf0;color:#241a12;border:3px solid var(--fs-accent,#333);border-radius:1.1rem;padding:1rem;box-shadow:0 10px 34px rgba(0,0,0,.35)}
+#fun-starter-dec30 .fs-panel[hidden]{display:none}
+#fun-starter-dec30 h2{font-size:1.2rem;margin:.1rem 0 .3rem;color:#241a12}
+#fun-starter-dec30 h3{font-size:.95rem;margin:.9rem 0 .35rem;color:#241a12}
+#fun-starter-dec30 p{font-size:.9rem;line-height:1.45;margin:.3rem 0}
+#fun-starter-dec30 .fs-row{display:flex;flex-wrap:wrap;gap:.4rem}
+#fun-starter-dec30 .fs-opt{min-height:44px;padding:.5rem .75rem;border-radius:.8rem;border:2px solid #241a12;background:#fff;color:#241a12;font-weight:600;cursor:pointer;font-size:.95rem}
+#fun-starter-dec30 .fs-opt[aria-pressed="true"]{background:#241a12;color:#fffaf0}
+#fun-starter-dec30 .fs-opt[aria-pressed="true"]::before{content:"✓ "}
+#fun-starter-dec30 button:focus-visible,#fun-starter-dec30 a:focus-visible{outline:4px solid #ffbf47;outline-offset:2px}
+#fun-starter-dec30 .fs-note{font-size:.82rem}
+#fun-starter-dec30 .fs-tldr{background:#fff;border:2px dashed var(--fs-accent,#333);border-radius:.8rem;padding:.7rem;margin-top:.5rem}
+#fun-starter-dec30 .fs-tldr[hidden]{display:none}
+html.fs-large{font-size:112.5%}html.fs-xl{font-size:125%}
+html.fs-dyslexia body,html.fs-dyslexia p,html.fs-dyslexia li{letter-spacing:.12em!important;word-spacing:.16em!important;line-height:1.9!important;text-align:left!important;font-family:Verdana,Geneva,system-ui,sans-serif!important}
+html.fs-underline a{text-decoration:underline!important;text-underline-offset:.18em}
+html.fs-narrow main,html.fs-narrow article{max-width:42rem!important;margin-left:auto!important;margin-right:auto!important}
+html.fs-motion-instant *,html.fs-motion-instant *::before,html.fs-motion-instant *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.fs-motion-gentle *,html.fs-motion-gentle *::before,html.fs-motion-gentle *::after{transition-duration:.15s!important;scroll-behavior:auto!important}
+html.fs-zen [aria-hidden="true"]{opacity:.25!important}
+html.fs-zen img,html.fs-zen video,html.fs-zen canvas{filter:saturate(.55)!important}
+html.fs-zen *,html.fs-zen *::before,html.fs-zen *::after{animation-duration:0s!important}
+html[data-fs-theme] body,html[data-fs-theme] main,html[data-fs-theme] section,html[data-fs-theme] article,html[data-fs-theme] header,html[data-fs-theme] footer,html[data-fs-theme] div,html[data-fs-theme] p,html[data-fs-theme] li,html[data-fs-theme] h1,html[data-fs-theme] h2,html[data-fs-theme] h3,html[data-fs-theme] h4,html[data-fs-theme] span,html[data-fs-theme] label,html[data-fs-theme] td,html[data-fs-theme] th{background-color:var(--fs-bg)!important;color:var(--fs-fg)!important}
+html[data-fs-theme] a{color:var(--fs-link)!important;text-decoration:underline!important}
+html[data-fs-theme] button,html[data-fs-theme] input,html[data-fs-theme] select,html[data-fs-theme] textarea{background-color:var(--fs-bg)!important;color:var(--fs-fg)!important;border-color:var(--fs-fg)!important}
+html[data-fs-theme="midnight-forest"]{--fs-bg:#10251c;--fs-fg:#fff7e0;--fs-link:#ffe08a}
+html[data-fs-theme="cream-plum"]{--fs-bg:#fff7ec;--fs-fg:#3d1530;--fs-link:#7a1042}
+html[data-fs-theme="desert-night"]{--fs-bg:#1d1633;--fs-fg:#fff3d6;--fs-link:#ffd166}
+html[data-fs-theme="warm-paper"]{--fs-bg:#fffaf0;--fs-fg:#2b2118;--fs-link:#7c2d12}
+html[data-fs-theme="ink"]{--fs-bg:#ffffff;--fs-fg:#111111;--fs-link:#0033cc}
+html[data-fs-theme="midnight-slate"]{--fs-bg:#141a24;--fs-fg:#f4f7fb;--fs-link:#9fd0ff}
+.fs-sparkle{position:fixed;z-index:2147482999;pointer-events:none;font-size:1.3rem;color:#ffbf47;text-shadow:0 0 6px #fff;animation:fs-pop .7s ease-out forwards}
+@keyframes fs-pop{from{opacity:1;transform:scale(.6) rotate(0)}to{opacity:0;transform:scale(1.5) rotate(40deg) translateY(-14px)}}
+#fs-ruler{position:fixed;left:0;right:0;height:2.4em;pointer-events:none;z-index:2147482998;background:rgba(180,220,170,.32);border-top:2px solid rgba(60,120,60,.55);border-bottom:2px solid rgba(60,120,60,.55);display:none}
+#fs-help{position:fixed;inset:0;z-index:2147483001;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:1rem}
+#fs-help[hidden]{display:none}
+#fs-help .fs-card{background:#fffaf0;color:#241a12;border-radius:1.1rem;padding:1.2rem;max-width:min(92vw,26rem);max-height:86vh;overflow:auto;font-family:system-ui,sans-serif}
+#fs-help button{min-height:44px;min-width:44px;margin:.25rem;padding:.5rem .8rem;border-radius:.8rem;border:2px solid #241a12;background:#fff;color:#241a12;font-weight:600;cursor:pointer}
+#fs-help button:focus-visible{outline:4px solid #ffbf47;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.fs-sparkle{display:none}}
+@media (forced-colors:active){#fun-starter-dec30 .fs-btn,#fun-starter-dec30 .fs-panel{forced-color-adjust:auto}}
+</style>
+<div id="fun-starter-dec30" style="--fs-accent:#5c1e3a">
+<button type="button" class="fs-btn" id="fs-open" aria-expanded="false" aria-controls="fs-panel">✦ Accessibility</button>
+<div class="fs-panel" id="fs-panel" role="region" aria-label="Accessibility choices" hidden>
+<h2>Make this page yours</h2><p>read freely. Your colors stay until you choose otherwise.</p>
+<h3>Text size</h3><div class="fs-row" role="group" aria-label="Text size">
+<button type="button" class="fs-opt" data-fs="size" data-v="normal" aria-pressed="true">Normal</button>
+<button type="button" class="fs-opt" data-fs="size" data-v="large" aria-pressed="false">Large</button>
+<button type="button" class="fs-opt" data-fs="size" data-v="xl" aria-pressed="false">Extra large</button></div>
+<h3>Cute contrast themes</h3><div class="fs-row" role="group" aria-label="Contrast theme">
+<button type="button" class="fs-opt" data-fs="theme" data-v="" aria-pressed="true">Site colors</button>
+<button type="button" class="fs-opt" data-fs="theme" data-v="ink" aria-pressed="false">High-Contrast Ink</button>
+<button type="button" class="fs-opt" data-fs="theme" data-v="midnight-slate" aria-pressed="false">Midnight Slate</button>
+<button type="button" class="fs-opt" data-fs="theme" data-v="cream-plum" aria-pressed="false">Cream &amp; Plum</button>
+<button type="button" class="fs-opt" data-fs="theme" data-v="warm-paper" aria-pressed="false">Warm Paper</button></div>
+<h3>Reading</h3><div class="fs-row">
+<button type="button" class="fs-opt" data-fs="dyslexia" aria-pressed="false">Easier reading spacing</button>
+<button type="button" class="fs-opt" data-fs="underline" aria-pressed="false">Underline links</button>
+<button type="button" class="fs-opt" data-fs="ruler" aria-pressed="false">Reading ruler</button><button type="button" class="fs-opt" data-fs="narrow" aria-pressed="false">Narrow column</button></div>
+<h3>VIP focus</h3><div class="fs-row"><button type="button" class="fs-opt" data-fs="zen" aria-pressed="false">VIP focus — calm page</button></div><p class="fs-note">Calms decoration and motion; content, prices and legal links stay.</p>
+<h3>Motion dial</h3><div class="fs-row" role="group" aria-label="Motion">
+<button type="button" class="fs-opt" data-fs="motion" data-v="full" aria-pressed="true">Full</button>
+<button type="button" class="fs-opt" data-fs="motion" data-v="gentle" aria-pressed="false">Gentle</button>
+<button type="button" class="fs-opt" data-fs="motion" data-v="instant" aria-pressed="false">Instant</button></div>
+<h3>Delight &amp; sound</h3><div class="fs-row">
+<button type="button" class="fs-opt" data-fs="sparkle" aria-pressed="true">Sparkle focus trail</button>
+<button type="button" class="fs-opt" data-fs="sounds" aria-pressed="false">Soft sounds (off by default)</button>
+<button type="button" class="fs-opt" id="fs-mute">Mute all sounds</button></div>
+<p class="fs-note">Sounds are opt-in only, never autoplay. Mute all turns them off right away.</p>
+<h3>TL;DR</h3><div class="fs-row"><button type="button" class="fs-opt" id="fs-tldr-btn" aria-expanded="false" aria-controls="fs-tldr">TL;DR — this page in its own words</button></div><div class="fs-tldr" id="fs-tldr" hidden></div><p class="fs-note">Pulled word-for-word from this page's heading and first full paragraph — no new claims. The full page remains the real version.</p>
+<h3>Shortcuts</h3><div class="fs-row">
+<button type="button" class="fs-opt" id="fs-help-btn">? Keyboard helper</button>
+<button type="button" class="fs-opt" id="fs-reset">Reset all choices</button></div>
+<p class="fs-note">Built into this page — no overlay. Choices save only in this browser on this device, never sent anywhere. Reset, or clearing this site's data, removes them. Your device's reduced-motion setting is respected too. Press ? or Ctrl/⌘+K for the helper (not while typing).</p>
+<p class="fs-note" id="fs-live" aria-live="polite"></p>
+</div></div>
+<div id="fs-ruler" aria-hidden="true"></div>
+<div id="fs-help" hidden role="dialog" aria-modal="true" aria-labelledby="fs-help-h"><div class="fs-card">
+<h2 id="fs-help-h">Keyboard helper</h2>
+<p><strong>?</strong> or <strong>Ctrl/⌘+K</strong> opens this helper. <strong>Escape</strong> closes panels and returns focus. <strong>Tab</strong> moves through controls; the sparkle marks where focus landed.</p>
+<div><button type="button" data-jump="main">Jump to main content</button><button type="button" data-jump="top">Back to top</button><button type="button" data-jump="footer">Jump to footer / legal</button><button type="button" id="fs-help-close">Close helper</button></div>
+</div></div>
+<script id="fun-starter-dec30-js">
+(function(){var KEY="kam-a11y-switch-v1",root=document.documentElement;
+var reduced=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var s={size:"normal",theme:"",dyslexia:false,underline:false,ruler:false,narrow:false,zen:false,motion:reduced?"instant":"full",sparkle:!reduced,sounds:false};
+try{var saved=JSON.parse(localStorage.getItem(KEY)||"{}");for(var k in s)if(k in saved)s[k]=saved[k];}catch(e){}
+if(reduced&&s.motion==="full")s.motion="instant";
+var open=document.getElementById("fs-open"),panel=document.getElementById("fs-panel"),live=document.getElementById("fs-live"),ruler=document.getElementById("fs-ruler");
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+function say(m){live.textContent=m;}
+var actx=null;function chime(f){if(!s.sounds)return;try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();var o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f||660;o.type="sine";g.gain.setValueAtTime(.06,actx.currentTime);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.35);o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.4);}catch(e){}}
+function apply(){root.classList.toggle("fs-large",s.size==="large");root.classList.toggle("fs-xl",s.size==="xl");
+root.classList.toggle("fs-dyslexia",!!s.dyslexia);root.classList.toggle("fs-underline",!!s.underline);
+root.classList.toggle("fs-narrow",!!s.narrow);s.zen=(s.zen===true||s.zen==="true");root.classList.toggle("fs-zen",s.zen);
+root.classList.toggle("fs-motion-gentle",s.motion==="gentle");root.classList.toggle("fs-motion-instant",s.motion==="instant");
+if(s.theme)root.setAttribute("data-fs-theme",s.theme);else root.removeAttribute("data-fs-theme");
+ruler.style.display=s.ruler?"block":"none";
+panel.querySelectorAll("[data-fs]").forEach(function(b){var f=b.getAttribute("data-fs"),v=b.getAttribute("data-v");
+var on=v!==null?String(s[f])===v:!!s[f];b.setAttribute("aria-pressed",on?"true":"false");});save();}
+panel.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+if(b.id==="fs-mute"){s.sounds=false;apply();say("All sounds muted.");return;}
+if(b.id==="fs-reset"){try{localStorage.removeItem(KEY);}catch(e2){}s={size:"normal",theme:"",dyslexia:false,underline:false,ruler:false,narrow:false,zen:false,motion:reduced?"instant":"full",sparkle:!reduced,sounds:false};apply();say("Choices reset. Site colors are back.");return;}
+if(b.id==="fs-help-btn"){showHelp();return;}
+if(b.id==="fs-tldr-btn"){var box=document.getElementById("fs-tldr");var show=box.hidden;
+if(show&&!box.dataset.done){var h=document.querySelector("h1"),ps=document.querySelectorAll("main p,article p,p"),txt="";
+for(var i=0;i<ps.length;i++){var t=(ps[i].textContent||"").trim();if(t.length>80&&!ps[i].closest("#fun-starter-dec30")){txt=t.slice(0,420);break;}}
+box.textContent="TL;DR — in this page's own words: "+((h?h.textContent.trim()+". ":"")+txt||"Use the headings and footer on this page for the short version.");box.dataset.done="1";}
+box.hidden=!show;b.setAttribute("aria-expanded",show?"true":"false");chime(520);return;}
+var f=b.getAttribute("data-fs");if(!f)return;var v=b.getAttribute("data-v");
+if(v!==null)s[f]=v;else s[f]=!s[f];
+if(f==="zen"){s.zen=(s.zen===true||s.zen==="true");say(s.zen?"Zen mode: calm page. Nothing is hidden — decoration quiets down.":"Chaos mode: full delight is back.");}
+if(f==="sounds"&&s.sounds)chime(880);else chime(660);
+apply();});
+function togglePanel(force){var show=typeof force==="boolean"?force:panel.hidden;panel.hidden=!show;open.setAttribute("aria-expanded",show?"true":"false");if(show){var first=panel.querySelector("button");if(first)first.focus();}}
+open.addEventListener("click",function(){togglePanel();chime(740);});
+document.addEventListener("click",function(e){if(!panel.hidden&&!e.target.closest("#fun-starter-dec30"))togglePanel(false);});
+var help=document.getElementById("fs-help"),lastFocus=null;
+function showHelp(){lastFocus=document.activeElement;help.hidden=false;document.getElementById("fs-help-close").focus();}
+function hideHelp(){help.hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+document.getElementById("fs-help-close").addEventListener("click",hideHelp);
+help.addEventListener("click",function(e){var b=e.target.closest("[data-jump]");if(!b)return;hideHelp();
+var t=b.getAttribute("data-jump")==="main"?document.querySelector("main"):b.getAttribute("data-jump")==="footer"?document.querySelector("footer"):document.body;
+if(t){t.setAttribute("tabindex","-1");t.focus({preventScroll:false});t.scrollIntoView();}});
+document.addEventListener("keydown",function(e){var typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement&&document.activeElement.tagName||"")||(document.activeElement&&document.activeElement.isContentEditable);
+if(e.key==="Escape"){if(!help.hidden)hideHelp();else if(!panel.hidden){togglePanel(false);open.focus();}return;}
+if(typing)return;
+if(e.key==="?"||((e.ctrlKey||e.metaKey)&&(e.key==="k"||e.key==="K"))){e.preventDefault();showHelp();}});
+document.addEventListener("focusin",function(e){if(s.ruler&&e.target.getBoundingClientRect){var r=e.target.getBoundingClientRect();ruler.style.top=(r.top+r.height/2-19)+"px";}
+if(!s.sparkle||s.motion!=="full"||reduced||!e.target.getBoundingClientRect)return;
+var r2=e.target.getBoundingClientRect();if(!r2.width)return;var sp=document.createElement("span");sp.className="fs-sparkle";sp.setAttribute("aria-hidden","true");sp.textContent="✦";
+sp.style.left=(r2.left+Math.min(r2.width,60))+"px";sp.style.top=(r2.top-6)+"px";document.body.appendChild(sp);setTimeout(function(){sp.remove();},750);});
+document.addEventListener("pointermove",function(e){if(s.ruler)ruler.style.top=(e.clientY-19)+"px";},{passive:true});
+apply();})();
+</script>
+
 </body>
 </html>
